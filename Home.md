@@ -1,7 +1,12 @@
 ## Overview
 some survey website for a new club Dan is starting. He is gonna add a brief description here.
 
-## Developement
+## API outline
+
+## Pages
+
+
+## Developement Technologies
 The general scheme and technologies used to develope
 
 ### Server-side

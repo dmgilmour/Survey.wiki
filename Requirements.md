@@ -2,18 +2,20 @@ I don't know how to write these
 
 # survey reqs, aka mvp
 
-Only Pitt users should be able to have an account, one account per person
+(!) = MVP requirements
 
-Users should be informed of all surveys they're eligible to complete and provided an easy way to access the survey
+* Only Pitt users should be able to have an account, one account per person
 
-Users should only be able to complete each survey once and be able to see which survey's they've completed
+* (!) Users should be informed of all surveys they're eligible to complete and provided an easy way to access the survey
 
-Users should be able to leave a survey partway through and come back to finish it
+* (!) Users should only be able to complete each survey once and be able to see which survey's they've completed
 
-Some surveys should allow users to edit their responses after completion
+* Users should be able to leave a survey partway through and come back to finish it
 
-Users' personally identifiable information (PII) such as name, email, or peoplesoft number should not be required in the survey and should not be present in the final form of the survey data
+* Some surveys should allow users to edit their responses after completion
 
-Users who are not signed in should be able to take a survey without logging in by verifying that they are a unique Pitt student after they've completed the survey
+* (!) Users' identifiable information such as name, email, or peoplesoft number should not be required in the survey and should not be present in the final form of the survey data
 
-Administrators looking at survey data should be able to access basic data on the user who submitted the survey such as year in school, major, and minor but not PII
+* Users who are not signed in should be able to take a survey without logging in by verifying that they are a unique Pitt student after they've completed the survey
+
+* (!) Administrators looking at survey data should be able to access basic data on the user who submitted the survey such as year in school, major, and minor but not identifiable information

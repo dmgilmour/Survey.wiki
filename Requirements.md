@@ -1,1 +1,17 @@
-home of reqs
+I don't know how to write these
+
+# survey reqs, aka mvp
+
+Only Pitt users should be able to have an account, one account per person
+
+Users should be informed of all surveys they're eligible to complete and provided an easy way to access the survey
+
+Users should only be able to complete each survey once and be able to see which survey's they've completed
+
+Users should be able to leave a survey partway through and come back to finish it
+
+Some surveys should allow users to edit their responses after completion
+
+Users' personally identifiable information (PII) such as name, email, or peoplesoft number should not be required in the survey and should not be present in the final form of the survey data
+
+Administrators looking at survey data should be able to access basic data on the user who submitted the survey such as year in school, major, and minor but not PII

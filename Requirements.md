@@ -14,4 +14,6 @@ Some surveys should allow users to edit their responses after completion
 
 Users' personally identifiable information (PII) such as name, email, or peoplesoft number should not be required in the survey and should not be present in the final form of the survey data
 
+Users who are not signed in should be able to take a survey without logging in by verifying that they are a unique Pitt student after they've completed the survey
+
 Administrators looking at survey data should be able to access basic data on the user who submitted the survey such as year in school, major, and minor but not PII

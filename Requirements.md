@@ -21,3 +21,7 @@ I don't know how to write these
 * (!) Administrators looking at survey data should be able to access basic data on the user who submitted the survey such as year in school, major, and minor but not identifiable information
 
 * (!) Administrators should be able to easily access all responses for a given survey
+
+* Administrators should be able to easily send a survey to individuals based off certain account info (year, major, etc.)
+
+* One owner account (Username: dec71, Password: Fl@nn3ls&Zip0ffs) will be able to assign Administrator privileges

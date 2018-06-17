@@ -16,6 +16,7 @@ There's a couple email sending API's but I imagine we'll need one
 
 ### Server-side
 [Flask](http://flask.pocoo.org/)
+
 [Flask guide](http://exploreflask.com/en/latest/preface.html)
 
 Server (gunicorn?)
